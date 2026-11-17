@@ -13,7 +13,7 @@
 :root{--bg:#030208;--panel:#0a0810;--border:#1f1830;--text:#e2dcf0;--muted:#7a7190;--neon:#c084fc;--hot:#f472b6;--green:#4ade80;--red:#f87171}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;position:relative}
-.bg{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:url('https://aphextwinsymbol.neocities.org/Zephron.png');background-repeat:repeat;background-size:160px 160px;opacity:.03;transform:rotate(-12deg) scale(1.4);animation:drift 40s linear infinite;filter:grayscale(.3) brightness(1.3)}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:url('https://aphextwinsymbol.neocities.org/zephronbackground.jpg');background-repeat:repeat;background-size:160px 160px;opacity:.03;transform:rotate(-12deg) scale(1.4);animation:drift 40s linear infinite;filter:grayscale(.3) brightness(1.3)}
 @keyframes drift{from{background-position:0 0}to{background-position:-160px 160px}}
 body::before{content:"";position:fixed;inset:0;z-index:0;background-image:linear-gradient(rgba(192,132,252,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(192,132,252,.03) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
 .page{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:32px 20px 60px}
